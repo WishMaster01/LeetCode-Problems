@@ -863,6 +863,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/WishMaster01/LeetCode-Problems/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2076-process-restricted-friend-requests) |
 ## Ordered Set
 |  |
 | ------- |
@@ -883,4 +884,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/WishMaster01/LeetCode-Problems/tree/master/3934-smallest-unique-subarray) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
