@@ -717,6 +717,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/WishMaster01/LeetCode-Problems/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/WishMaster01/LeetCode-Problems/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [2097-valid-arrangement-of-pairs](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
+| [2360-longest-cycle-in-a-graph](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2360-longest-cycle-in-a-graph) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/WishMaster01/LeetCode-Problems/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/WishMaster01/LeetCode-Problems/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Tree
@@ -799,6 +800,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/WishMaster01/LeetCode-Problems/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/WishMaster01/LeetCode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/WishMaster01/LeetCode-Problems/tree/master/1267-count-servers-that-communicate) |
+| [2360-longest-cycle-in-a-graph](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2360-longest-cycle-in-a-graph) |
 ## DP on Trees
 |  |
 | ------- |
@@ -931,10 +933,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/WishMaster01/LeetCode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
+| [2360-longest-cycle-in-a-graph](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2360-longest-cycle-in-a-graph) |
 ## Topological Sort
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/WishMaster01/LeetCode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2360-longest-cycle-in-a-graph](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2360-longest-cycle-in-a-graph) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -960,4 +964,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/WishMaster01/LeetCode-Problems/tree/master/0785-is-graph-bipartite) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [2360-longest-cycle-in-a-graph](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2360-longest-cycle-in-a-graph) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [2360-longest-cycle-in-a-graph](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2360-longest-cycle-in-a-graph) |
 <!---LeetCode Topics End-->
