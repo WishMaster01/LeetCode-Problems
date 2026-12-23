@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2301-match-substring-after-replacement) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -270,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/WishMaster01/LeetCode-Problems/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2262-total-appeal-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/WishMaster01/LeetCode-Problems/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/WishMaster01/LeetCode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -310,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/WishMaster01/LeetCode-Problems/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1357-apply-discount-every-n-orders](https://github.com/WishMaster01/LeetCode-Problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/WishMaster01/LeetCode-Problems/tree/master/1932-merge-bsts-to-create-single-bst) |
+| [2262-total-appeal-of-a-string](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/WishMaster01/LeetCode-Problems/tree/master/2747-count-zero-request-servers) |
